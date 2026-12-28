@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Planeo-Compozy.zip",
+    "path": "Planeo-Compozy.zip",
+    "size": 1703509,
+    "sha256": "795835bde9a0cdfa374c19e836838bde53f7a5532f5c6ac24f0575495042c0bb",
+    "entries": 45,
+    "repo": "ohanalabs-ai/compozy",
+    "description": "Original configuration and evidence for Compozy."
+  },
+  {
+    "name": "Planeo-Labs.zip",
+    "path": "Planeo-Labs.zip",
+    "size": 2065844,
+    "sha256": "59e6be7f068c7372ccb4d4e8d6e9aeed5e2d689efbaa072ffc1925bebb1f328f",
+    "entries": 170,
+    "repo": "planeodev/desktop-user-experience",
+    "description": "Operator experiments, kind manifests, transport, receipts and evaluation scripts."
+  },
+  {
+    "name": "Planeo-Remote-Skill.zip",
+    "path": "Planeo-Remote-Skill.zip",
+    "size": 3851,
+    "sha256": "636946db28736c48847779572d9f6c6cd42c17d5da03aa848b7148d8fb3aedf3",
+    "entries": 4,
+    "repo": "planeodev/desktop-user-experience",
+    "description": "Small remote skill client handoff."
+  },
+  {
+    "name": "Planeo-Review.zip",
+    "path": "Planeo-Review.zip",
+    "size": 31232150,
+    "sha256": "94f0e417c2f289f47c52a05645d75a24613602a0724d0e8834d90c7165739c7a",
+    "entries": 455,
+    "repo": "planeodev/desktop-user-experience",
+    "description": "Decision lab with the three trials, screenshots, customer interviews, Herdr and Archify."
+  }
+]
