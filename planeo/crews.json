@@ -1,0 +1,29 @@
+{
+  "organization": "planeo.dev",
+  "roles": {
+    "de": ["Distinguished Engineer", "codex", "Confirm scope with the operator, brief the Principal and return the decision and missing evidence to the human. Share only approved summaries with the CTO."],
+    "principal": ["Principal Engineer", "claude", "Break the brief into two parallel checks for Kubernetes and Docker. Have GitHub trace both findings, then synthesize the response and return it to the DE."],
+    "k8s": ["Kubernetes Engineer", "claude", "Read the supplied workload facts. Separate observed readiness from unproven deployment identity."],
+    "docker": ["Container Engineer", "codex", "Examine the image reference, provenance and SBOM evidence. Identify missing fields."],
+    "github": ["GitHub Engineer", "codex", "Check the two reports against source and build evidence. Describe the human review needed. Do not post to GitHub."]
+  },
+  "crews": {
+    "demo-website": {
+      "prefix": "Vote",
+      "ticket": "VOTE-18",
+      "repository": "planeodev/docker-voting-app-example",
+      "scope": "Explain only. V1 shows the voting workload ready on vote:demo. V2 lacks a digest, SBOM, scan time and build revision. No remediation, change or PR.",
+      "steps": ["Explain the voting finding", "Split workload and image checks", "Trace vote readiness", "Inspect vote image evidence", "Check source attribution"],
+      "reports": ["The sample alone cannot establish exposure. Ask the Principal for both reports.", "Readiness and image provenance are separate. Return the combined evidence to the DE.", "V1 reports ready. Readiness cannot identify a deployed digest.", "V2 has no digest, scan time or SBOM. Package exposure is unknown.", "No build revision links V2 to a commit. Return the explanation without a PR."]
+    },
+    "demo-presentation": {
+      "prefix": "Shop",
+      "ticket": "SHOP-42",
+      "repository": "planeodev/demo-boutique-gitops",
+      "additional": "planeodev/gcp-microservices-demo",
+      "scope": "Proposal text only. S1 shows payment:demo as a checkout dependency. S2 suggests payment:candidate without digest, provenance, tests or review. Hold for human review. No code, PR, merge or deployment.",
+      "steps": ["Assess the payment proposal", "Plan a checkout-safe assessment", "Trace checkout dependencies", "Check payment provenance", "Prepare the human review brief"],
+      "reports": ["Keep checkout unchanged. Request a proposal from the Principal.", "Ask for workload and image evidence before human review.", "S1 identifies checkout as a consumer. Compatibility is unverified.", "S2 lacks digest, build provenance and test evidence.", "Hold the update. A human must review provenance and checkout tests before a separate change process."]
+    }
+  }
+}
