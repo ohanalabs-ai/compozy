@@ -28,7 +28,7 @@
     },
     "dependencies": {
         "electron-updater": "6.8.11",
-        "tar": "8.1.5"
+        "tar": "8.2.2"
     },
     "devDependencies": {
         "@compozy/i18n": "workspace:*",
